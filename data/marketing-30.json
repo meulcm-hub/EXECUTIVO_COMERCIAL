@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-11-29T01:57:10.266139+00:00",
+  "generated_at_utc": "2026-11-29T17:38:57.149359+00:00",
   "period": {
     "since": "2026-10-31",
     "until": "2026-11-29"
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "3413.09",
-      "impressions": 291102,
-      "clicks": 2874
+      "spend": "3501.97",
+      "impressions": 295622,
+      "clicks": 2916
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4522.06",
-      "impressions": 534575,
-      "clicks": 3489
+      "spend": "4626.89",
+      "impressions": 544718,
+      "clicks": 3554
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3655.24",
-      "impressions": 275881,
-      "clicks": 2231
+      "spend": "3740.72",
+      "impressions": 281588,
+      "clicks": 2265
     }
   ],
   "cv_by_project_normalized": {
@@ -84,22 +84,22 @@
       "outra_ou_nao_informada": 17
     },
     "residencial village lagoas": {
-      "leads_period": 177,
-      "meta_declarada": 145,
+      "leads_period": 180,
+      "meta_declarada": 147,
       "meta_whatsapp_cv": 12,
       "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 131,
+      "meta_outros_cv": 133,
       "google_declarada": 4,
-      "outra_ou_nao_informada": 28
+      "outra_ou_nao_informada": 29
     },
     "residencial jatoba": {
-      "leads_period": 135,
+      "leads_period": 136,
       "meta_declarada": 117,
       "meta_whatsapp_cv": 8,
       "meta_busca_compartilhada_cv": 45,
       "meta_outros_cv": 64,
       "google_declarada": 2,
-      "outra_ou_nao_informada": 16
+      "outra_ou_nao_informada": 17
     },
     "residencial extrema meu lar": {
       "leads_period": 40,
@@ -111,11 +111,11 @@
       "outra_ou_nao_informada": 40
     },
     "spe arraial costa verde club": {
-      "leads_period": 44,
-      "meta_declarada": 37,
+      "leads_period": 46,
+      "meta_declarada": 39,
       "meta_whatsapp_cv": 0,
       "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 35,
+      "meta_outros_cv": 37,
       "google_declarada": 1,
       "outra_ou_nao_informada": 6
     }

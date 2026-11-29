@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-11-29T01:56:56.499707+00:00",
+  "generated_at_utc": "2026-11-29T17:38:42.298669+00:00",
   "period": {
     "since": "2026-11-23",
     "until": "2026-11-29"
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "718.86",
-      "impressions": 51630,
-      "clicks": 461
+      "spend": "807.74",
+      "impressions": 56150,
+      "clicks": 503
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "956.99",
-      "impressions": 101931,
-      "clicks": 635
+      "spend": "1061.82",
+      "impressions": 112074,
+      "clicks": 700
     },
     {
       "account_id": "272429171879216",
@@ -68,29 +68,38 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "811.03",
-      "impressions": 52760,
-      "clicks": 477
+      "spend": "896.51",
+      "impressions": 58467,
+      "clicks": 511
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 45,
-      "meta_declarada": 33,
+      "leads_period": 48,
+      "meta_declarada": 35,
       "meta_whatsapp_cv": 6,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 26,
+      "meta_outros_cv": 28,
       "google_declarada": 2,
-      "outra_ou_nao_informada": 10
+      "outra_ou_nao_informada": 11
     },
     "residencial jatoba": {
-      "leads_period": 38,
+      "leads_period": 39,
       "meta_declarada": 30,
       "meta_whatsapp_cv": 2,
       "meta_busca_compartilhada_cv": 16,
       "meta_outros_cv": 12,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 7
+      "outra_ou_nao_informada": 8
+    },
+    "spe arraial costa verde club": {
+      "leads_period": 11,
+      "meta_declarada": 7,
+      "meta_whatsapp_cv": 0,
+      "meta_busca_compartilhada_cv": 1,
+      "meta_outros_cv": 6,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 3
     }
   },
   "cv_counts_validated": true,
