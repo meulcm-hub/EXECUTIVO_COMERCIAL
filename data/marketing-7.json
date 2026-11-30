@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-11-29T17:38:42.298669+00:00",
+  "generated_at_utc": "2026-11-30T02:36:04.599809+00:00",
   "period": {
-    "since": "2026-11-23",
-    "until": "2026-11-29"
+    "since": "2026-11-24",
+    "until": "2026-11-30"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "807.74",
-      "impressions": 56150,
-      "clicks": 503
+      "spend": "712.66",
+      "impressions": 49865,
+      "clicks": 422
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "1061.82",
-      "impressions": 112074,
-      "clicks": 700
+      "spend": "964.74",
+      "impressions": 98258,
+      "clicks": 627
     },
     {
       "account_id": "272429171879216",
@@ -68,38 +68,29 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "896.51",
-      "impressions": 58467,
-      "clicks": 511
+      "spend": "857.53",
+      "impressions": 55114,
+      "clicks": 481
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 48,
-      "meta_declarada": 35,
+      "leads_period": 41,
+      "meta_declarada": 28,
       "meta_whatsapp_cv": 6,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 28,
+      "meta_outros_cv": 21,
       "google_declarada": 2,
       "outra_ou_nao_informada": 11
     },
     "residencial jatoba": {
-      "leads_period": 39,
-      "meta_declarada": 30,
+      "leads_period": 32,
+      "meta_declarada": 26,
       "meta_whatsapp_cv": 2,
-      "meta_busca_compartilhada_cv": 16,
-      "meta_outros_cv": 12,
+      "meta_busca_compartilhada_cv": 13,
+      "meta_outros_cv": 11,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 8
-    },
-    "spe arraial costa verde club": {
-      "leads_period": 11,
-      "meta_declarada": 7,
-      "meta_whatsapp_cv": 0,
-      "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 6,
-      "google_declarada": 1,
-      "outra_ou_nao_informada": 3
+      "outra_ou_nao_informada": 5
     }
   },
   "cv_counts_validated": true,
