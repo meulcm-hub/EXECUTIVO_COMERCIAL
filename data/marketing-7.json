@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-02T06:47:17.943723+00:00",
+  "generated_at_utc": "2026-12-03T11:16:14.168037+00:00",
   "period": {
-    "since": "2026-11-26",
-    "until": "2026-12-02"
+    "since": "2026-11-27",
+    "until": "2026-12-03"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "509.12",
-      "impressions": 36933,
-      "clicks": 272
+      "spend": "559.64",
+      "impressions": 42633,
+      "clicks": 330
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "649.70",
-      "impressions": 62830,
-      "clicks": 381
+      "spend": "775.20",
+      "impressions": 77790,
+      "clicks": 486
     },
     {
       "account_id": "272429171879216",
@@ -68,29 +68,29 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "600.46",
-      "impressions": 39618,
-      "clicks": 338
+      "spend": "751.16",
+      "impressions": 45645,
+      "clicks": 367
     }
   ],
   "cv_by_project_normalized": {
-    "residencial village lagoas": {
-      "leads_period": 24,
-      "meta_declarada": 15,
-      "meta_whatsapp_cv": 3,
-      "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 11,
-      "google_declarada": 1,
-      "outra_ou_nao_informada": 8
-    },
     "residencial jatoba": {
-      "leads_period": 21,
-      "meta_declarada": 16,
-      "meta_whatsapp_cv": 1,
-      "meta_busca_compartilhada_cv": 8,
+      "leads_period": 15,
+      "meta_declarada": 12,
+      "meta_whatsapp_cv": 0,
+      "meta_busca_compartilhada_cv": 5,
       "meta_outros_cv": 7,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 5
+      "outra_ou_nao_informada": 3
+    },
+    "residencial village lagoas": {
+      "leads_period": 28,
+      "meta_declarada": 17,
+      "meta_whatsapp_cv": 2,
+      "meta_busca_compartilhada_cv": 0,
+      "meta_outros_cv": 15,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 10
     }
   },
   "cv_counts_validated": true,
