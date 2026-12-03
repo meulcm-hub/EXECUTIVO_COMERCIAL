@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "CV CRM CVDW /api/v1/cvdw/unidades/precos",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "projects": [
     {
       "project_id": 2,
@@ -169,6 +169,23 @@
       "minimum": 229000.0,
       "median": 255000.0,
       "maximum": 299000.0,
+      "currency": "BRL",
+      "price_field": "valor",
+      "selection_rule": "active_today_latest_effective_start"
+    },
+    {
+      "project_id": 15,
+      "project": "RESIDENCIAL EXTREMA MEU LAR",
+      "table_id": 299,
+      "table_name": "Residencial Extrema Meu Lar",
+      "status": "ok",
+      "reference_month": "2026-12",
+      "effective_from": "2026-12-01",
+      "effective_to": "2027-01-10",
+      "priced_units": 192,
+      "minimum": 210000.0,
+      "median": 210000.0,
+      "maximum": 210000.0,
       "currency": "BRL",
       "price_field": "valor",
       "selection_rule": "active_today_latest_effective_start"
