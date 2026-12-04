@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-04T08:44:02.756002+00:00",
+  "generated_at_utc": "2026-12-04T17:51:54.066306+00:00",
   "period": {
     "since": "2026-11-05",
     "until": "2026-12-04"
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "3780.41",
-      "impressions": 310632,
-      "clicks": 3061
+      "spend": "3840.90",
+      "impressions": 314821,
+      "clicks": 3097
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4465.69",
-      "impressions": 509333,
-      "clicks": 3347
+      "spend": "4561.74",
+      "impressions": 518035,
+      "clicks": 3413
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3809.44",
-      "impressions": 269463,
-      "clicks": 2191
+      "spend": "3883.27",
+      "impressions": 274868,
+      "clicks": 2241
     }
   ],
   "cv_by_project_normalized": {
@@ -111,20 +111,20 @@
       "outra_ou_nao_informada": 6
     },
     "residencial jatoba": {
-      "leads_period": 130,
-      "meta_declarada": 112,
+      "leads_period": 132,
+      "meta_declarada": 114,
       "meta_whatsapp_cv": 6,
-      "meta_busca_compartilhada_cv": 44,
-      "meta_outros_cv": 62,
+      "meta_busca_compartilhada_cv": 45,
+      "meta_outros_cv": 63,
       "google_declarada": 1,
       "outra_ou_nao_informada": 17
     },
     "residencial village lagoas": {
-      "leads_period": 174,
-      "meta_declarada": 138,
+      "leads_period": 178,
+      "meta_declarada": 142,
       "meta_whatsapp_cv": 13,
       "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 123,
+      "meta_outros_cv": 127,
       "google_declarada": 4,
       "outra_ou_nao_informada": 32
     }
