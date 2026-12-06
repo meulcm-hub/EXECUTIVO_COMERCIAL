@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-06T02:14:10.758488+00:00",
+  "generated_at_utc": "2026-12-06T17:46:56.689798+00:00",
   "period": {
     "since": "2026-11-07",
     "until": "2026-12-06"
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "3756.10",
-      "impressions": 302751,
-      "clicks": 2967
+      "spend": "3833.65",
+      "impressions": 308184,
+      "clicks": 3001
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4649.55",
-      "impressions": 519961,
-      "clicks": 3437
+      "spend": "4744.94",
+      "impressions": 529819,
+      "clicks": 3487
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3939.62",
-      "impressions": 278657,
-      "clicks": 2285
+      "spend": "4021.08",
+      "impressions": 283429,
+      "clicks": 2341
     }
   ],
   "cv_by_project_normalized": {
@@ -93,11 +93,11 @@
       "outra_ou_nao_informada": 6
     },
     "residencial jatoba": {
-      "leads_period": 134,
-      "meta_declarada": 116,
+      "leads_period": 138,
+      "meta_declarada": 120,
       "meta_whatsapp_cv": 6,
       "meta_busca_compartilhada_cv": 45,
-      "meta_outros_cv": 65,
+      "meta_outros_cv": 69,
       "google_declarada": 1,
       "outra_ou_nao_informada": 17
     },
