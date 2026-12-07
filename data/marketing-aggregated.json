@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-06T17:46:56.689798+00:00",
+  "generated_at_utc": "2026-12-07T02:25:33.403723+00:00",
   "period": {
-    "since": "2026-11-07",
-    "until": "2026-12-06"
+    "since": "2026-11-08",
+    "until": "2026-12-07"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "3833.65",
-      "impressions": 308184,
-      "clicks": 3001
+      "spend": "3755.61",
+      "impressions": 299063,
+      "clicks": 2923
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4744.94",
-      "impressions": 529819,
-      "clicks": 3487
+      "spend": "4699.12",
+      "impressions": 525190,
+      "clicks": 3439
     },
     {
       "account_id": "272429171879216",
@@ -60,44 +60,44 @@
       "account_id": "347253318197280",
       "account_name": "LCM - Jacarandá",
       "currency": "BRL",
-      "spend": "1867.84",
-      "impressions": 82535,
-      "clicks": 591
+      "spend": "1203.76",
+      "impressions": 51001,
+      "clicks": 369
     },
     {
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "4021.08",
-      "impressions": 283429,
-      "clicks": 2341
+      "spend": "3999.11",
+      "impressions": 282074,
+      "clicks": 2324
     }
   ],
   "cv_by_project_normalized": {
     "residencial flores do cerrado jacaranda": {
-      "leads_period": 96,
-      "meta_declarada": 83,
+      "leads_period": 76,
+      "meta_declarada": 63,
       "meta_whatsapp_cv": 7,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 75,
+      "meta_outros_cv": 55,
       "google_declarada": 1,
       "outra_ou_nao_informada": 12
     },
     "spe arraial costa verde club": {
-      "leads_period": 49,
-      "meta_declarada": 42,
+      "leads_period": 47,
+      "meta_declarada": 40,
       "meta_whatsapp_cv": 0,
       "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 40,
+      "meta_outros_cv": 38,
       "google_declarada": 1,
       "outra_ou_nao_informada": 6
     },
     "residencial jatoba": {
-      "leads_period": 138,
-      "meta_declarada": 120,
+      "leads_period": 136,
+      "meta_declarada": 118,
       "meta_whatsapp_cv": 6,
       "meta_busca_compartilhada_cv": 45,
-      "meta_outros_cv": 69,
+      "meta_outros_cv": 67,
       "google_declarada": 1,
       "outra_ou_nao_informada": 17
     },
@@ -111,13 +111,13 @@
       "outra_ou_nao_informada": 34
     },
     "residencial village lagoas": {
-      "leads_period": 184,
-      "meta_declarada": 149,
+      "leads_period": 182,
+      "meta_declarada": 148,
       "meta_whatsapp_cv": 13,
       "meta_busca_compartilhada_cv": 4,
-      "meta_outros_cv": 132,
+      "meta_outros_cv": 131,
       "google_declarada": 3,
-      "outra_ou_nao_informada": 32
+      "outra_ou_nao_informada": 31
     }
   },
   "cv_counts_validated": true,
