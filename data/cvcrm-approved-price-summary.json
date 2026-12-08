@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "CV CRM CVDW /api/v1/cvdw/unidades/precos",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "projects": [
     {
       "project_id": 2,
@@ -72,40 +72,6 @@
       "selection_rule": "active_today_latest_effective_start"
     },
     {
-      "project_id": 6,
-      "project": "RESIDENCIAL JATOBÁ",
-      "table_id": 298,
-      "table_name": "Tabela - Novembro/2026",
-      "status": "ok",
-      "reference_month": "2026-12",
-      "effective_from": "2026-11-01",
-      "effective_to": "2026-12-07",
-      "priced_units": 76,
-      "minimum": 239000.0,
-      "median": 270950.0,
-      "maximum": 288900.0,
-      "currency": "BRL",
-      "price_field": "valor",
-      "selection_rule": "active_today_latest_effective_start"
-    },
-    {
-      "project_id": 8,
-      "project": "RESIDENCIAL VILLAGE LAGOAS",
-      "table_id": 293,
-      "table_name": "Tabela Novembro/26",
-      "status": "ok",
-      "reference_month": "2026-12",
-      "effective_from": "2026-11-01",
-      "effective_to": "2026-12-07",
-      "priced_units": 333,
-      "minimum": 169900.0,
-      "median": 202900.0,
-      "maximum": 235000.0,
-      "currency": "BRL",
-      "price_field": "valor",
-      "selection_rule": "active_today_latest_effective_start"
-    },
-    {
       "project_id": 9,
       "project": "SPE ARRAIAL COSTA VERDE",
       "table_id": 117,
@@ -118,57 +84,6 @@
       "minimum": 330000.0,
       "median": 425000.0,
       "maximum": 3355376.29,
-      "currency": "BRL",
-      "price_field": "valor",
-      "selection_rule": "active_today_latest_effective_start"
-    },
-    {
-      "project_id": 11,
-      "project": "SPE ARRAIAL COSTA VERDE CLUB",
-      "table_id": 297,
-      "table_name": "Tabela - Novembro/2026",
-      "status": "ok",
-      "reference_month": "2026-12",
-      "effective_from": "2026-11-01",
-      "effective_to": "2026-12-07",
-      "priced_units": 157,
-      "minimum": 420000.0,
-      "median": 585000.0,
-      "maximum": 991235.0,
-      "currency": "BRL",
-      "price_field": "valor",
-      "selection_rule": "active_today_latest_effective_start"
-    },
-    {
-      "project_id": 12,
-      "project": "RESIDENCIAL GREEN PLAZA",
-      "table_id": 296,
-      "table_name": "Tabela - Novembro/2026",
-      "status": "ok",
-      "reference_month": "2026-12",
-      "effective_from": "2026-11-01",
-      "effective_to": "2026-12-07",
-      "priced_units": 98,
-      "minimum": 180000.0,
-      "median": 386190.0,
-      "maximum": 839999.0,
-      "currency": "BRL",
-      "price_field": "valor",
-      "selection_rule": "active_today_latest_effective_start"
-    },
-    {
-      "project_id": 14,
-      "project": "RESIDENCIAL FLORRES DO CERRADO IPÊ",
-      "table_id": 295,
-      "table_name": "Tabela - Novembro/2026",
-      "status": "ok",
-      "reference_month": "2026-12",
-      "effective_from": "2026-11-01",
-      "effective_to": "2026-12-07",
-      "priced_units": 276,
-      "minimum": 229000.0,
-      "median": 255000.0,
-      "maximum": 299000.0,
       "currency": "BRL",
       "price_field": "valor",
       "selection_rule": "active_today_latest_effective_start"
@@ -189,14 +104,6 @@
       "currency": "BRL",
       "price_field": "valor",
       "selection_rule": "active_today_latest_effective_start"
-    },
-    {
-      "project_id": 16,
-      "project": "RESIDENCIAL FLORES DO CERRADO JACARANDÁ",
-      "table_id": 294,
-      "status": "review_required_price_outlier",
-      "reference_month": "2026-12",
-      "priced_units": 254
     }
   ]
 }
