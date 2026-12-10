@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-08T21:17:32.857409+00:00",
+  "generated_at_utc": "2026-12-09T23:59:51.349963+00:00",
   "period": {
-    "since": "2026-12-02",
-    "until": "2026-12-08"
+    "since": "2026-12-03",
+    "until": "2026-12-09"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "802.59",
-      "impressions": 68405,
-      "clicks": 537
+      "spend": "773.52",
+      "impressions": 66452,
+      "clicks": 495
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "1317.76",
-      "impressions": 130920,
-      "clicks": 851
+      "spend": "1083.03",
+      "impressions": 105006,
+      "clicks": 700
     },
     {
       "account_id": "272429171879216",
@@ -68,29 +68,29 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "1131.52",
-      "impressions": 84280,
-      "clicks": 628
+      "spend": "995.49",
+      "impressions": 79886,
+      "clicks": 589
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 44,
-      "meta_declarada": 38,
+      "leads_period": 39,
+      "meta_declarada": 35,
       "meta_whatsapp_cv": 3,
       "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 33,
+      "meta_outros_cv": 30,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 6
+      "outra_ou_nao_informada": 4
     },
     "residencial jatoba": {
-      "leads_period": 17,
-      "meta_declarada": 17,
+      "leads_period": 18,
+      "meta_declarada": 16,
       "meta_whatsapp_cv": 0,
       "meta_busca_compartilhada_cv": 3,
-      "meta_outros_cv": 14,
+      "meta_outros_cv": 13,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 0
+      "outra_ou_nao_informada": 2
     }
   },
   "cv_counts_validated": true,

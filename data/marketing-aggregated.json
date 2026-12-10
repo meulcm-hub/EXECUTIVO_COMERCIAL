@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-08T21:17:49.237598+00:00",
+  "generated_at_utc": "2026-12-10T00:00:02.771785+00:00",
   "period": {
-    "since": "2026-11-09",
-    "until": "2026-12-08"
+    "since": "2026-11-10",
+    "until": "2026-12-09"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "3783.22",
-      "impressions": 299921,
-      "clicks": 2890
+      "spend": "3772.15",
+      "impressions": 299470,
+      "clicks": 2852
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4597.92",
-      "impressions": 513824,
-      "clicks": 3282
+      "spend": "4423.70",
+      "impressions": 489907,
+      "clicks": 3097
     },
     {
       "account_id": "272429171879216",
@@ -60,64 +60,73 @@
       "account_id": "347253318197280",
       "account_name": "LCM - Jacarandá",
       "currency": "BRL",
-      "spend": "666.90",
-      "impressions": 28508,
-      "clicks": 198
+      "spend": "250.11",
+      "impressions": 9727,
+      "clicks": 75
     },
     {
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "4017.22",
-      "impressions": 286905,
-      "clicks": 2313
+      "spend": "3983.36",
+      "impressions": 283805,
+      "clicks": 2281
     }
   ],
   "cv_by_project_normalized": {
     "residencial flores do cerrado jacaranda": {
-      "leads_period": 50,
-      "meta_declarada": 37,
-      "meta_whatsapp_cv": 7,
+      "leads_period": 29,
+      "meta_declarada": 18,
+      "meta_whatsapp_cv": 5,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 29,
+      "meta_outros_cv": 12,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 12
+      "outra_ou_nao_informada": 10
     },
-    "spe arraial costa verde club": {
-      "leads_period": 48,
-      "meta_declarada": 41,
-      "meta_whatsapp_cv": 1,
-      "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 38,
+    "residencial jatoba": {
+      "leads_period": 131,
+      "meta_declarada": 111,
+      "meta_whatsapp_cv": 5,
+      "meta_busca_compartilhada_cv": 46,
+      "meta_outros_cv": 60,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 6
+      "outra_ou_nao_informada": 19
     },
     "residencial extrema meu lar": {
-      "leads_period": 36,
+      "leads_period": 33,
       "meta_declarada": 1,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 0,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 35
+      "outra_ou_nao_informada": 32
     },
-    "residencial jatoba": {
-      "leads_period": 134,
-      "meta_declarada": 116,
-      "meta_whatsapp_cv": 6,
-      "meta_busca_compartilhada_cv": 46,
-      "meta_outros_cv": 64,
+    "residencial terra solis": {
+      "leads_period": 11,
+      "meta_declarada": 0,
+      "meta_whatsapp_cv": 0,
+      "meta_busca_compartilhada_cv": 0,
+      "meta_outros_cv": 0,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 17
+      "outra_ou_nao_informada": 10
+    },
+    "spe arraial costa verde club": {
+      "leads_period": 47,
+      "meta_declarada": 39,
+      "meta_whatsapp_cv": 1,
+      "meta_busca_compartilhada_cv": 2,
+      "meta_outros_cv": 36,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 7
     },
     "residencial village lagoas": {
-      "leads_period": 178,
-      "meta_declarada": 145,
-      "meta_whatsapp_cv": 16,
+      "leads_period": 170,
+      "meta_declarada": 138,
+      "meta_whatsapp_cv": 15,
       "meta_busca_compartilhada_cv": 4,
-      "meta_outros_cv": 125,
+      "meta_outros_cv": 119,
       "google_declarada": 2,
-      "outra_ou_nao_informada": 31
+      "outra_ou_nao_informada": 30
     }
   },
   "cv_counts_validated": true,
