@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-09T23:59:51.349963+00:00",
+  "generated_at_utc": "2026-12-11T02:30:36.753051+00:00",
   "period": {
-    "since": "2026-12-03",
-    "until": "2026-12-09"
+    "since": "2026-12-05",
+    "until": "2026-12-11"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "773.52",
-      "impressions": 66452,
-      "clicks": 495
+      "spend": "622.94",
+      "impressions": 54122,
+      "clicks": 390
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "1083.03",
-      "impressions": 105006,
-      "clicks": 700
+      "spend": "718.87",
+      "impressions": 75802,
+      "clicks": 428
     },
     {
       "account_id": "272429171879216",
@@ -68,29 +68,38 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "995.49",
-      "impressions": 79886,
-      "clicks": 589
+      "spend": "676.97",
+      "impressions": 58274,
+      "clicks": 423
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 39,
-      "meta_declarada": 35,
-      "meta_whatsapp_cv": 3,
-      "meta_busca_compartilhada_cv": 2,
-      "meta_outros_cv": 30,
+      "leads_period": 28,
+      "meta_declarada": 23,
+      "meta_whatsapp_cv": 4,
+      "meta_busca_compartilhada_cv": 1,
+      "meta_outros_cv": 18,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 4
+      "outra_ou_nao_informada": 5
     },
     "residencial jatoba": {
-      "leads_period": 18,
-      "meta_declarada": 16,
-      "meta_whatsapp_cv": 0,
-      "meta_busca_compartilhada_cv": 3,
-      "meta_outros_cv": 13,
+      "leads_period": 17,
+      "meta_declarada": 14,
+      "meta_whatsapp_cv": 1,
+      "meta_busca_compartilhada_cv": 1,
+      "meta_outros_cv": 12,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 2
+      "outra_ou_nao_informada": 3
+    },
+    "residencial extrema meu lar": {
+      "leads_period": 11,
+      "meta_declarada": 0,
+      "meta_whatsapp_cv": 0,
+      "meta_busca_compartilhada_cv": 0,
+      "meta_outros_cv": 0,
+      "google_declarada": 0,
+      "outra_ou_nao_informada": 11
     }
   },
   "cv_counts_validated": true,
