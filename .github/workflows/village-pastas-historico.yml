@@ -1,0 +1,48 @@
+name: Village Lagoas - contagem historica de reservas
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/village-pastas-historico.yml']
+permissions:
+  contents: read
+jobs:
+  contar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r requirements.txt
+      - name: Contar reservas por mes sem dados pessoais
+        env:
+          CVCRM_DOMINIO: ${{ secrets.CVCRM_DOMINIO }}
+          CVCRM_EMAIL: ${{ secrets.CVCRM_EMAIL }}
+          CVCRM_TOKEN: ${{ secrets.CVCRM_TOKEN }}
+        run: |
+          python - <<'PY'
+          import sys, os, json, datetime as dt
+          from collections import Counter
+          sys.path.insert(0, 'scripts')
+          from refresh_reservas import credentials, request, read_pages, dimension, day
+          from server import compact
+          try:
+              base,email,token=credentials(os.environ)
+              cutoff=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M:%S')
+              rows,_=read_pages(lambda p:request(base,email,token,'/api/v1/cvdw/reservas',p,cutoff),'idreserva')
+              counts=Counter()
+              missing=total=0
+              for row in rows.values():
+                  if compact(dimension(row,['empreendimento','nome_empreendimento']))!=compact('RESIDENCIAL VILLAGE LAGOAS'):continue
+                  total+=1
+                  date=day(row.get('data_cad'))
+                  if not date:missing+=1
+                  elif date<'2024-08-20':counts[date[:7]]+=1
+              print('VILLAGE_COUNTS',json.dumps([total,missing,counts],sort_keys=True))
+          except Exception:
+              sys.exit('Falha na leitura de reservas')
+          PY
