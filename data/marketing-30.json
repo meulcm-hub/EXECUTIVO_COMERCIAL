@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-16T04:15:40.286426+00:00",
+  "generated_at_utc": "2026-12-16T19:24:12.939914+00:00",
   "period": {
     "since": "2026-11-17",
     "until": "2026-12-16"
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "4098.73",
-      "impressions": 448537,
-      "clicks": 2676
+      "spend": "4137.38",
+      "impressions": 453683,
+      "clicks": 2703
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3589.79",
-      "impressions": 264160,
-      "clicks": 2063
+      "spend": "3625.79",
+      "impressions": 268879,
+      "clicks": 2084
     }
   ],
   "cv_by_project_normalized": {
@@ -83,41 +83,41 @@
       "google_declarada": 1,
       "outra_ou_nao_informada": 12
     },
-    "residencial extrema meu lar": {
-      "leads_period": 39,
+    "residencial extrema meu lar lt 3": {
+      "leads_period": 40,
       "meta_declarada": 1,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 0,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 38
+      "outra_ou_nao_informada": 39
     },
     "spe arraial costa verde club": {
-      "leads_period": 36,
+      "leads_period": 37,
       "meta_declarada": 26,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 2,
       "meta_outros_cv": 23,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 9
+      "outra_ou_nao_informada": 10
     },
     "residencial jatoba": {
-      "leads_period": 121,
-      "meta_declarada": 102,
+      "leads_period": 122,
+      "meta_declarada": 103,
       "meta_whatsapp_cv": 6,
       "meta_busca_compartilhada_cv": 42,
-      "meta_outros_cv": 54,
+      "meta_outros_cv": 55,
       "google_declarada": 1,
       "outra_ou_nao_informada": 18
     },
     "residencial village lagoas": {
-      "leads_period": 154,
-      "meta_declarada": 122,
+      "leads_period": 158,
+      "meta_declarada": 124,
       "meta_whatsapp_cv": 14,
       "meta_busca_compartilhada_cv": 5,
-      "meta_outros_cv": 103,
+      "meta_outros_cv": 105,
       "google_declarada": 2,
-      "outra_ou_nao_informada": 30
+      "outra_ou_nao_informada": 32
     }
   },
   "cv_counts_validated": true,
