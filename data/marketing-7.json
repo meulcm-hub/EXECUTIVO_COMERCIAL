@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-16T19:24:03.715795+00:00",
+  "generated_at_utc": "2026-12-17T01:44:57.872636+00:00",
   "period": {
-    "since": "2026-12-10",
-    "until": "2026-12-16"
+    "since": "2026-12-11",
+    "until": "2026-12-17"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "388.66",
-      "impressions": 35325,
-      "clicks": 249
+      "spend": "305.52",
+      "impressions": 27458,
+      "clicks": 191
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "704.08",
-      "impressions": 89376,
-      "clicks": 429
+      "spend": "602.61",
+      "impressions": 75143,
+      "clicks": 377
     },
     {
       "account_id": "272429171879216",
@@ -68,38 +68,29 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "524.76",
-      "impressions": 50052,
-      "clicks": 322
+      "spend": "474.34",
+      "impressions": 45155,
+      "clicks": 285
     }
   ],
   "cv_by_project_normalized": {
-    "residencial extrema meu lar lt 3": {
-      "leads_period": 17,
-      "meta_declarada": 0,
-      "meta_whatsapp_cv": 0,
-      "meta_busca_compartilhada_cv": 0,
-      "meta_outros_cv": 0,
-      "google_declarada": 0,
-      "outra_ou_nao_informada": 17
-    },
     "residencial village lagoas": {
-      "leads_period": 29,
-      "meta_declarada": 21,
-      "meta_whatsapp_cv": 2,
+      "leads_period": 25,
+      "meta_declarada": 20,
+      "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 1,
       "meta_outros_cv": 18,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 8
+      "outra_ou_nao_informada": 5
     },
     "residencial jatoba": {
-      "leads_period": 21,
-      "meta_declarada": 17,
-      "meta_whatsapp_cv": 3,
+      "leads_period": 16,
+      "meta_declarada": 13,
+      "meta_whatsapp_cv": 2,
       "meta_busca_compartilhada_cv": 0,
-      "meta_outros_cv": 14,
+      "meta_outros_cv": 11,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 4
+      "outra_ou_nao_informada": 3
     }
   },
   "cv_counts_validated": true,
