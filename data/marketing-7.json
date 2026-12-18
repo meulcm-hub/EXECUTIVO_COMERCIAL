@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-17T15:44:06.751766+00:00",
+  "generated_at_utc": "2026-12-18T00:22:50.704138+00:00",
   "period": {
-    "since": "2026-12-11",
-    "until": "2026-12-17"
+    "since": "2026-12-12",
+    "until": "2026-12-18"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "305.52",
-      "impressions": 27458,
-      "clicks": 191
+      "spend": "222.46",
+      "impressions": 20028,
+      "clicks": 141
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "632.86",
-      "impressions": 79262,
-      "clicks": 405
+      "spend": "518.52",
+      "impressions": 68009,
+      "clicks": 355
     },
     {
       "account_id": "272429171879216",
@@ -68,26 +68,26 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "504.30",
-      "impressions": 48350,
-      "clicks": 300
+      "spend": "527.88",
+      "impressions": 51980,
+      "clicks": 317
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 28,
-      "meta_declarada": 22,
+      "leads_period": 25,
+      "meta_declarada": 20,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 20,
+      "meta_outros_cv": 18,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 6
+      "outra_ou_nao_informada": 5
     },
     "residencial jatoba": {
-      "leads_period": 17,
-      "meta_declarada": 14,
+      "leads_period": 18,
+      "meta_declarada": 15,
       "meta_whatsapp_cv": 3,
-      "meta_busca_compartilhada_cv": 0,
+      "meta_busca_compartilhada_cv": 1,
       "meta_outros_cv": 11,
       "google_declarada": 0,
       "outra_ou_nao_informada": 3
