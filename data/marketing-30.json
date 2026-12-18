@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-18T00:23:00.899019+00:00",
+  "generated_at_utc": "2026-12-18T15:41:53.968469+00:00",
   "period": {
     "since": "2026-11-19",
     "until": "2026-12-18"
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "3913.50",
-      "impressions": 428838,
-      "clicks": 2555
+      "spend": "3939.22",
+      "impressions": 432208,
+      "clicks": 2582
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3434.91",
-      "impressions": 260139,
-      "clicks": 1984
+      "spend": "3457.68",
+      "impressions": 262704,
+      "clicks": 1998
     }
   ],
   "cv_by_project_normalized": {
@@ -93,13 +93,13 @@
       "outra_ou_nao_informada": 17
     },
     "residencial village lagoas": {
-      "leads_period": 156,
+      "leads_period": 157,
       "meta_declarada": 121,
       "meta_whatsapp_cv": 13,
       "meta_busca_compartilhada_cv": 5,
       "meta_outros_cv": 103,
       "google_declarada": 2,
-      "outra_ou_nao_informada": 33
+      "outra_ou_nao_informada": 34
     },
     "residencial extrema meu lar lt 3": {
       "leads_period": 34,
