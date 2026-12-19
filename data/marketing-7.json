@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-18T15:41:45.050528+00:00",
+  "generated_at_utc": "2026-12-19T00:15:19.989402+00:00",
   "period": {
-    "since": "2026-12-12",
-    "until": "2026-12-18"
+    "since": "2026-12-13",
+    "until": "2026-12-19"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "222.46",
-      "impressions": 20028,
-      "clicks": 141
+      "spend": "151.65",
+      "impressions": 12841,
+      "clicks": 87
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "544.24",
-      "impressions": 71379,
-      "clicks": 382
+      "spend": "434.80",
+      "impressions": 58339,
+      "clicks": 318
     },
     {
       "account_id": "272429171879216",
@@ -68,27 +68,27 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "550.65",
-      "impressions": 54545,
-      "clicks": 331
+      "spend": "429.18",
+      "impressions": 46184,
+      "clicks": 273
     }
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 26,
-      "meta_declarada": 20,
+      "leads_period": 21,
+      "meta_declarada": 16,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 18,
+      "meta_outros_cv": 14,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 6
+      "outra_ou_nao_informada": 5
     },
     "residencial jatoba": {
-      "leads_period": 18,
-      "meta_declarada": 15,
+      "leads_period": 16,
+      "meta_declarada": 13,
       "meta_whatsapp_cv": 3,
-      "meta_busca_compartilhada_cv": 1,
-      "meta_outros_cv": 11,
+      "meta_busca_compartilhada_cv": 2,
+      "meta_outros_cv": 8,
       "google_declarada": 0,
       "outra_ou_nao_informada": 3
     }
