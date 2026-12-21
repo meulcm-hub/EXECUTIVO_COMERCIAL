@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-21T00:20:07.395369+00:00",
+  "generated_at_utc": "2026-12-21T18:50:04.278926+00:00",
   "period": {
     "since": "2026-11-22",
     "until": "2026-12-21"
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "3631.29",
-      "impressions": 405426,
-      "clicks": 2385
+      "spend": "3665.10",
+      "impressions": 411391,
+      "clicks": 2421
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3208.00",
-      "impressions": 255922,
-      "clicks": 1862
+      "spend": "3249.47",
+      "impressions": 262010,
+      "clicks": 1893
     }
   ],
   "cv_by_project_normalized": {
@@ -84,10 +84,10 @@
       "outra_ou_nao_informada": 32
     },
     "residencial jatoba": {
-      "leads_period": 98,
-      "meta_declarada": 80,
+      "leads_period": 99,
+      "meta_declarada": 81,
       "meta_whatsapp_cv": 6,
-      "meta_busca_compartilhada_cv": 25,
+      "meta_busca_compartilhada_cv": 26,
       "meta_outros_cv": 49,
       "google_declarada": 1,
       "outra_ou_nao_informada": 17
@@ -102,11 +102,11 @@
       "outra_ou_nao_informada": 7
     },
     "residencial village lagoas": {
-      "leads_period": 142,
-      "meta_declarada": 110,
-      "meta_whatsapp_cv": 12,
+      "leads_period": 146,
+      "meta_declarada": 114,
+      "meta_whatsapp_cv": 14,
       "meta_busca_compartilhada_cv": 5,
-      "meta_outros_cv": 93,
+      "meta_outros_cv": 95,
       "google_declarada": 2,
       "outra_ou_nao_informada": 30
     },
