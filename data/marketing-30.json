@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-22T02:37:40.970781+00:00",
+  "generated_at_utc": "2026-12-22T16:37:38.329138+00:00",
   "period": {
     "since": "2026-11-23",
     "until": "2026-12-22"
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "3487.13",
-      "impressions": 390784,
-      "clicks": 2308
+      "spend": "3509.81",
+      "impressions": 394142,
+      "clicks": 2333
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3091.63",
-      "impressions": 252999,
-      "clicks": 1800
+      "spend": "3118.35",
+      "impressions": 255544,
+      "clicks": 1814
     }
   ],
   "cv_by_project_normalized": {
@@ -84,18 +84,18 @@
       "outra_ou_nao_informada": 16
     },
     "spe arraial costa verde club": {
-      "leads_period": 24,
-      "meta_declarada": 16,
-      "meta_whatsapp_cv": 1,
+      "leads_period": 25,
+      "meta_declarada": 17,
+      "meta_whatsapp_cv": 2,
       "meta_busca_compartilhada_cv": 1,
       "meta_outros_cv": 14,
       "google_declarada": 1,
       "outra_ou_nao_informada": 7
     },
     "residencial village lagoas": {
-      "leads_period": 138,
-      "meta_declarada": 106,
-      "meta_whatsapp_cv": 14,
+      "leads_period": 140,
+      "meta_declarada": 108,
+      "meta_whatsapp_cv": 16,
       "meta_busca_compartilhada_cv": 4,
       "meta_outros_cv": 88,
       "google_declarada": 2,
