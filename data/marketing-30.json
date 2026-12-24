@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-23T16:28:29.118810+00:00",
+  "generated_at_utc": "2026-12-24T01:19:05.074788+00:00",
   "period": {
-    "since": "2026-11-24",
-    "until": "2026-12-23"
+    "since": "2026-11-25",
+    "until": "2026-12-24"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "2115.53",
-      "impressions": 172224,
-      "clicks": 1324
+      "spend": "1970.31",
+      "impressions": 162031,
+      "clicks": 1224
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "3390.45",
-      "impressions": 381634,
-      "clicks": 2247
+      "spend": "3263.18",
+      "impressions": 369248,
+      "clicks": 2140
     },
     {
       "account_id": "272429171879216",
@@ -68,56 +68,56 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "3026.74",
-      "impressions": 252085,
-      "clicks": 1743
+      "spend": "2928.12",
+      "impressions": 247610,
+      "clicks": 1690
     }
   ],
   "cv_by_project_normalized": {
-    "residencial village lagoas": {
-      "leads_period": 133,
-      "meta_declarada": 101,
-      "meta_whatsapp_cv": 16,
-      "meta_busca_compartilhada_cv": 4,
-      "meta_outros_cv": 81,
-      "google_declarada": 2,
-      "outra_ou_nao_informada": 30
-    },
     "spe arraial costa verde club": {
-      "leads_period": 23,
-      "meta_declarada": 16,
+      "leads_period": 22,
+      "meta_declarada": 15,
       "meta_whatsapp_cv": 2,
-      "meta_busca_compartilhada_cv": 1,
+      "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 13,
       "google_declarada": 1,
       "outra_ou_nao_informada": 6
     },
+    "residencial jatoba": {
+      "leads_period": 78,
+      "meta_declarada": 65,
+      "meta_whatsapp_cv": 6,
+      "meta_busca_compartilhada_cv": 18,
+      "meta_outros_cv": 41,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 12
+    },
+    "residencial village lagoas": {
+      "leads_period": 125,
+      "meta_declarada": 94,
+      "meta_whatsapp_cv": 14,
+      "meta_busca_compartilhada_cv": 4,
+      "meta_outros_cv": 76,
+      "google_declarada": 2,
+      "outra_ou_nao_informada": 29
+    },
     "residencial extrema meu lar lt 3": {
-      "leads_period": 31,
+      "leads_period": 30,
       "meta_declarada": 1,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 0,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 30
-    },
-    "residencial jatoba": {
-      "leads_period": 84,
-      "meta_declarada": 70,
-      "meta_whatsapp_cv": 6,
-      "meta_busca_compartilhada_cv": 21,
-      "meta_outros_cv": 43,
-      "google_declarada": 1,
-      "outra_ou_nao_informada": 13
+      "outra_ou_nao_informada": 29
     },
     "residencial terra solis": {
-      "leads_period": 12,
+      "leads_period": 13,
       "meta_declarada": 0,
       "meta_whatsapp_cv": 0,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 0,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 11
+      "outra_ou_nao_informada": 12
     }
   },
   "cv_counts_validated": true,
