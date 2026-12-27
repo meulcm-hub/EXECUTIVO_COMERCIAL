@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-27T00:31:58.246191+00:00",
+  "generated_at_utc": "2026-12-27T16:00:08.469075+00:00",
   "period": {
     "since": "2026-11-28",
     "until": "2026-12-27"
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "2882.34",
-      "impressions": 349356,
-      "clicks": 1963
+      "spend": "2905.08",
+      "impressions": 355279,
+      "clicks": 1983
     },
     {
       "account_id": "272429171879216",
@@ -84,11 +84,11 @@
       "outra_ou_nao_informada": 29
     },
     "residencial village lagoas": {
-      "leads_period": 109,
-      "meta_declarada": 84,
+      "leads_period": 110,
+      "meta_declarada": 85,
       "meta_whatsapp_cv": 11,
       "meta_busca_compartilhada_cv": 3,
-      "meta_outros_cv": 70,
+      "meta_outros_cv": 71,
       "google_declarada": 2,
       "outra_ou_nao_informada": 23
     },
