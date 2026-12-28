@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-27T16:00:08.469075+00:00",
+  "generated_at_utc": "2026-12-28T00:52:49.469820+00:00",
   "period": {
-    "since": "2026-11-28",
-    "until": "2026-12-27"
+    "since": "2026-11-29",
+    "until": "2026-12-28"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,17 +28,17 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "1618.15",
-      "impressions": 138650,
-      "clicks": 1027
+      "spend": "1531.08",
+      "impressions": 131424,
+      "clicks": 969
     },
     {
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "2905.08",
-      "impressions": 355279,
-      "clicks": 1983
+      "spend": "2800.43",
+      "impressions": 349814,
+      "clicks": 1942
     },
     {
       "account_id": "272429171879216",
@@ -68,9 +68,9 @@
       "account_id": "1183301460107081",
       "account_name": "LCM - Jatobá",
       "currency": "BRL",
-      "spend": "2528.52",
-      "impressions": 226070,
-      "clicks": 1459
+      "spend": "2384.80",
+      "impressions": 217107,
+      "clicks": 1394
     }
   ],
   "cv_by_project_normalized": {
@@ -84,20 +84,20 @@
       "outra_ou_nao_informada": 29
     },
     "residencial village lagoas": {
-      "leads_period": 110,
-      "meta_declarada": 85,
+      "leads_period": 105,
+      "meta_declarada": 83,
       "meta_whatsapp_cv": 11,
       "meta_busca_compartilhada_cv": 3,
-      "meta_outros_cv": 71,
-      "google_declarada": 2,
-      "outra_ou_nao_informada": 23
+      "meta_outros_cv": 69,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 21
     },
     "spe arraial costa verde club": {
-      "leads_period": 19,
-      "meta_declarada": 13,
+      "leads_period": 18,
+      "meta_declarada": 12,
       "meta_whatsapp_cv": 2,
       "meta_busca_compartilhada_cv": 0,
-      "meta_outros_cv": 11,
+      "meta_outros_cv": 10,
       "google_declarada": 0,
       "outra_ou_nao_informada": 6
     },
@@ -114,8 +114,8 @@
       "leads_period": 58,
       "meta_declarada": 49,
       "meta_whatsapp_cv": 5,
-      "meta_busca_compartilhada_cv": 8,
-      "meta_outros_cv": 36,
+      "meta_busca_compartilhada_cv": 9,
+      "meta_outros_cv": 35,
       "google_declarada": 0,
       "outra_ou_nao_informada": 9
     }
