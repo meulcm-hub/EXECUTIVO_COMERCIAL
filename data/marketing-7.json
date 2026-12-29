@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-29T03:34:22.110273+00:00",
+  "generated_at_utc": "2026-12-29T17:05:21.833446+00:00",
   "period": {
     "since": "2026-12-23",
     "until": "2026-12-29"
@@ -75,11 +75,20 @@
   ],
   "cv_by_project_normalized": {
     "residencial village lagoas": {
-      "leads_period": 10,
+      "leads_period": 11,
       "meta_declarada": 8,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 7,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 2
+    },
+    "residencial jatoba": {
+      "leads_period": 10,
+      "meta_declarada": 8,
+      "meta_whatsapp_cv": 2,
+      "meta_busca_compartilhada_cv": 4,
+      "meta_outros_cv": 2,
       "google_declarada": 1,
       "outra_ou_nao_informada": 1
     }
