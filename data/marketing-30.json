@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-30T01:49:41.412779+00:00",
+  "generated_at_utc": "2026-12-30T16:56:20.326851+00:00",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-30"
@@ -102,13 +102,13 @@
       "outra_ou_nao_informada": 6
     },
     "residencial village lagoas": {
-      "leads_period": 101,
+      "leads_period": 102,
       "meta_declarada": 80,
       "meta_whatsapp_cv": 10,
       "meta_busca_compartilhada_cv": 3,
       "meta_outros_cv": 67,
       "google_declarada": 1,
-      "outra_ou_nao_informada": 20
+      "outra_ou_nao_informada": 21
     }
   },
   "cv_counts_validated": true,
