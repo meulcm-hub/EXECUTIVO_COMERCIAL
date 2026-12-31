@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-30T16:56:20.326851+00:00",
+  "generated_at_utc": "2026-12-31T01:36:24.616594+00:00",
   "period": {
-    "since": "2026-12-01",
-    "until": "2026-12-30"
+    "since": "2026-12-02",
+    "until": "2026-12-31"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -28,9 +28,9 @@
       "account_id": "332967835423799",
       "account_name": "LCM - Arraial Costa Verde",
       "currency": "BRL",
-      "spend": "1326.07",
-      "impressions": 116430,
-      "clicks": 863
+      "spend": "1317.73",
+      "impressions": 115180,
+      "clicks": 858
     },
     {
       "account_id": "626593228944023",
@@ -74,23 +74,14 @@
     }
   ],
   "cv_by_project_normalized": {
-    "residencial jatoba": {
-      "leads_period": 59,
-      "meta_declarada": 50,
-      "meta_whatsapp_cv": 6,
-      "meta_busca_compartilhada_cv": 11,
-      "meta_outros_cv": 33,
-      "google_declarada": 1,
-      "outra_ou_nao_informada": 8
-    },
     "residencial extrema meu lar lt 3": {
-      "leads_period": 30,
+      "leads_period": 29,
       "meta_declarada": 1,
       "meta_whatsapp_cv": 1,
       "meta_busca_compartilhada_cv": 0,
       "meta_outros_cv": 0,
       "google_declarada": 0,
-      "outra_ou_nao_informada": 29
+      "outra_ou_nao_informada": 28
     },
     "spe arraial costa verde club": {
       "leads_period": 15,
@@ -109,6 +100,15 @@
       "meta_outros_cv": 67,
       "google_declarada": 1,
       "outra_ou_nao_informada": 21
+    },
+    "residencial jatoba": {
+      "leads_period": 57,
+      "meta_declarada": 49,
+      "meta_whatsapp_cv": 6,
+      "meta_busca_compartilhada_cv": 10,
+      "meta_outros_cv": 33,
+      "google_declarada": 1,
+      "outra_ou_nao_informada": 7
     }
   },
   "cv_counts_validated": true,
