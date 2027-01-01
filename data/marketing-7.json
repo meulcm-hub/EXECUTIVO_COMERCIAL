@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "cv_channel_rules_version": 2,
-  "generated_at_utc": "2026-12-31T17:05:26.749380+00:00",
+  "generated_at_utc": "2027-01-01T01:51:10.846925+00:00",
   "period": {
-    "since": "2026-12-25",
-    "until": "2026-12-31"
+    "since": "2026-12-26",
+    "until": "2027-01-01"
   },
   "status": "COMPLETO_META_CV_AGREGADO",
   "meta_accounts": [
@@ -36,9 +36,9 @@
       "account_id": "626593228944023",
       "account_name": "LCM - Village Sete Lagoas",
       "currency": "BRL",
-      "spend": "152.69",
-      "impressions": 37409,
-      "clicks": 177
+      "spend": "96.31",
+      "impressions": 25454,
+      "clicks": 108
     },
     {
       "account_id": "272429171879216",
